@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "ioana",
+    "platform": "web",
+    "profile": "Contabilă, 31, din Timișoara, anxioasă de câteva luni, caută pentru prima dată un psiholog; citește în română, pe iPhone, seara, în pauze scurte.",
+    "goal": "Să afle dacă acest psiholog lucrează cu anxietatea și să-i scrie pe WhatsApp sau să-l sune, fără să se încurce.",
+    "locale": "ro-RO",
+    "geo": [45.7489, 21.2087],
+    "device": {"name": "iPhone 13, Safari (WebKit)", "emulate": "iPhone 13", "theme": "light"}
+  },
+  {
+    "id": "mihai",
+    "platform": "web",
+    "profile": "Tehnician, 44, din Timișoara, caută o evaluare psihologică pentru fiica lui; are textul mărit pe telefon și nu are răbdare cu paginile lungi.",
+    "goal": "Să înțeleagă ce evaluări psihologice există și unde e cabinetul, apoi să deschidă harta.",
+    "locale": "ro-RO",
+    "geo": [45.7489, 21.2087],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}
   }
 ]
