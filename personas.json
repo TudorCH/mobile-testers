@@ -232,5 +232,23 @@
     "locale": "ro-RO",
     "geo": [45.7489, 21.2087],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}
+  },
+  {
+    "id": "andreea",
+    "platform": "web",
+    "profile": "Studentă, 23, din Timișoara, are emoții mari când vorbește în public; a auzit de Toastmasters de la o colegă și citește în română, pe iPhone.",
+    "goal": "Să afle când și unde e următoarea ședință, dacă poate veni ca invitată fără să se înscrie și cum ia legătura cu clubul.",
+    "locale": "ro-RO",
+    "geo": [45.7489, 21.2087],
+    "device": {"name": "iPhone 13, Safari (WebKit)", "emulate": "iPhone 13", "theme": "light"}
+  },
+  {
+    "id": "radu",
+    "platform": "web",
+    "profile": "Inginer, 38, din Timișoara, vrea să-și îmbunătățească prezentările de la job; are textul mărit pe un telefon Android și nu are răbdare cu paginile lungi.",
+    "goal": "Să înțeleagă cum decurge o ședință, cât costă să devină membru și ce pași are de făcut ca să se înscrie.",
+    "locale": "ro-RO",
+    "geo": [45.7489, 21.2087],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}
   }
 ]
